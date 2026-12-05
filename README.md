@@ -201,6 +201,7 @@ Additionally to being globally recognized and used as protocol for sharing and s
 ## References
 
 * [REST](https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm) -- Representational State Transfer
+* [JSONRPC](https://www.jsonrpc.org/specification) -- A light weight remote procedure call protocol
 * [RFC3966](https://datatracker.ietf.org/doc/html/rfc3966) -- The tel URI for Telephone Numbers
 * [RFC3986](https://datatracker.ietf.org/doc/html/rfc3986) -- Uniform Resource Identifier (URI): Generic Syntax
 * [RFC4648](https://datatracker.ietf.org/doc/html/rfc4648) -- The Base16, Base32, and Base64 Data Encodings
@@ -209,6 +210,7 @@ Additionally to being globally recognized and used as protocol for sharing and s
 * [RFC6557](https://datatracker.ietf.org/doc/html/rfc6557) -- Procedures for Maintaining the Time Zone Database
 * [RFC6901](https://datatracker.ietf.org/doc/html/rfc6901) -- JSON Pointer
 * [RFC6902](https://datatracker.ietf.org/doc/html/rfc6902) -- JSON Patch
+* [RFC7396](https://datatracker.ietf.org/doc/html/rfc7396) -- JSON Merge Patch
 * [RFC7642](https://datatracker.ietf.org/doc/html/rfc7642) -- System for Cross-domain Identity Management: Definitions, Overview, Concepts, and Requirements
 * [RFC7643](https://datatracker.ietf.org/doc/html/rfc7643) -- System for Cross-domain Identity Management: Core Schema
 * [RFC7644](https://datatracker.ietf.org/doc/html/rfc7644) -- System for Cross-domain Identity Management: Protocol
